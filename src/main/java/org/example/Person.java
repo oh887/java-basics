@@ -1,12 +1,16 @@
 package org.example;
 
 public class Person {
-    String firstName = "Nikolay";
-    String lastName = "Baskov";
-    String age = "25";
+    String firstName;
+    String lastName;
+    int age;
 
     public static void main(String[] args) {
         Person person = new Person();
+        person.firstName = "Nikolay";
+        person.lastName = "Baskov";
+        person.age = 25;
+
         person.introduce();
     }
 

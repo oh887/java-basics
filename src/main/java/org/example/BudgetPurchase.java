@@ -1,11 +1,12 @@
 package org.example;
 
 import java.util.List;
+import java.util.Locale;
 
-public class FourthTask {
+public class BudgetPurchase {
     public static void main(String[] args) {
-        FourthTask fourthTask = new FourthTask();
-        fourthTask.calculateFruitPrices();
+        BudgetPurchase budgetPurchase = new BudgetPurchase();
+        budgetPurchase.calculateFruitPrices();
     }
 
     public void calculateFruitPrices() {
@@ -19,8 +20,8 @@ public class FourthTask {
             count++;
         }
 
-        System.out.printf("Куплено: %d шт. на сумму %.2f%n", count, total);
-        System.out.printf("Остаток бюджета: %.2f%n", budget - total);
+        System.out.printf(Locale.US, "Куплено: %d шт. на сумму %.2f%n", count, total);
+        System.out.printf(Locale.US, "Остаток бюджета: %.2f%n", budget - total);
         System.out.println("Не куплено: " + (prices.size() - count) + " шт.");
     }
 }
