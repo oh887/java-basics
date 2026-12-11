@@ -10,7 +10,7 @@ public class CartMain {
         cart.addProduct(bread, 2);
         cart.addProduct(milk, 1);
         cart.addProduct(apple, 3);
-        cart.addProduct(bread, 1);
+        cart.addProduct(new Product("Хлеб", 45.50), 1);
 
         System.out.println("Количество товаров: " + cart.getProductCount());
         System.out.printf("Общая сумма: %.2f%n", cart.getTotalPrice());

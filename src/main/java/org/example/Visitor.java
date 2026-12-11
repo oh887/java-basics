@@ -16,5 +16,8 @@ public class Visitor {
             new Visitor();
             System.out.println("Всего посетителей: " + Visitor.getTotalVisitors());
         }
+
+        // totalVisitors — статическая переменная: она одна на весь класс Visitor.
+        // После создания пяти объектов getTotalVisitors() вернул бы 5 через любой из них.
     }
 }
